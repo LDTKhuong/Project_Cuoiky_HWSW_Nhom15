@@ -1,0 +1,7 @@
+RISC_V_axi_uartlite_0_2.vhd,vhdl,xil_defaultlib,../../../bd/RISC_V/ip/RISC_V_axi_uartlite_0_2/sim/RISC_V_axi_uartlite_0_2.vhd,incdir="../../../../RISC_V_Final.gen/sources_1/bd/RISC_V/ipshared/c2c6"incdir="../../../../RISC_V_Final.gen/sources_1/bd/RISC_V/ipshared/c2c6"
+RISC_V_Pipeline_top_1_0.v,verilog,xil_defaultlib,../../../bd/RISC_V/ip/RISC_V_Pipeline_top_1_0/sim/RISC_V_Pipeline_top_1_0.v,incdir="../../../../RISC_V_Final.gen/sources_1/bd/RISC_V/ipshared/c2c6"incdir="../../../../RISC_V_Final.gen/sources_1/bd/RISC_V/ipshared/c2c6"
+RISC_V_clk_wiz_1_clk_wiz.v,verilog,xil_defaultlib,../../../bd/RISC_V/ip/RISC_V_clk_wiz_1/RISC_V_clk_wiz_1_clk_wiz.v,incdir="../../../../RISC_V_Final.gen/sources_1/bd/RISC_V/ipshared/c2c6"incdir="../../../../RISC_V_Final.gen/sources_1/bd/RISC_V/ipshared/c2c6"
+RISC_V_clk_wiz_1.v,verilog,xil_defaultlib,../../../bd/RISC_V/ip/RISC_V_clk_wiz_1/RISC_V_clk_wiz_1.v,incdir="../../../../RISC_V_Final.gen/sources_1/bd/RISC_V/ipshared/c2c6"incdir="../../../../RISC_V_Final.gen/sources_1/bd/RISC_V/ipshared/c2c6"
+RISC_V_rst_clk_wiz_100M_1.vhd,vhdl,xil_defaultlib,../../../bd/RISC_V/ip/RISC_V_rst_clk_wiz_100M_1/sim/RISC_V_rst_clk_wiz_100M_1.vhd,incdir="../../../../RISC_V_Final.gen/sources_1/bd/RISC_V/ipshared/c2c6"incdir="../../../../RISC_V_Final.gen/sources_1/bd/RISC_V/ipshared/c2c6"
+RISC_V.v,verilog,xil_defaultlib,../../../bd/RISC_V/sim/RISC_V.v,incdir="../../../../RISC_V_Final.gen/sources_1/bd/RISC_V/ipshared/c2c6"incdir="../../../../RISC_V_Final.gen/sources_1/bd/RISC_V/ipshared/c2c6"
+glbl.v,Verilog,xil_defaultlib,glbl.v

@@ -1,0 +1,7 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"../../../../RISC_V_Final.ip_user_files/bd/RISC_V/ip/RISC_V_axi_uartlite_0_2/sim/RISC_V_axi_uartlite_0_2.vhd" \
+"../../../../RISC_V_Final.ip_user_files/bd/RISC_V/ip/RISC_V_rst_clk_wiz_100M_1/sim/RISC_V_rst_clk_wiz_100M_1.vhd" \
+
+# Do not sort compile order
+nosort

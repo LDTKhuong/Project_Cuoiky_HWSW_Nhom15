@@ -1,0 +1,31 @@
+{
+   "ActiveEmotionalView":"Default View",
+   "Default View_ScaleFactor":"1.15417",
+   "Default View_TopLeft":"-152,0",
+   "ExpandedHierarchyInLayout":"",
+   "guistr":"# # String gsaved with Nlview 7.5.8 2022-09-21 7111 VDI=41 GEI=38 GUI=JA:10.0
+#  -string -flagsOSRD
+preplace port uart_rtl -pg 1 -lvl 6 -x 1430 -y 140 -defaultsOSRD
+preplace port port-id_sys_clock -pg 1 -lvl 0 -x -10 -y 150 -defaultsOSRD
+preplace port port-id_reset_rtl -pg 1 -lvl 0 -x -10 -y 70 -defaultsOSRD
+preplace inst axi_uartlite_0 -pg 1 -lvl 5 -x 1285 -y 150 -defaultsOSRD
+preplace inst Pipeline_top_1 -pg 1 -lvl 3 -x 670 -y 70 -defaultsOSRD
+preplace inst Pipeline_top_1_axi_periph -pg 1 -lvl 4 -x 1000 -y 130 -defaultsOSRD
+preplace inst clk_wiz -pg 1 -lvl 1 -x 110 -y 140 -defaultsOSRD
+preplace inst rst_clk_wiz -pg 1 -lvl 2 -x 390 -y 110 -defaultsOSRD
+preplace netloc clk_wiz_clk_out1 1 1 4 220 10 560 140 850 250 1140J
+preplace netloc clk_wiz_locked 1 1 1 N 150
+preplace netloc reset_rtl_1 1 0 2 20 70 200
+preplace netloc rst_clk_wiz_100M_peripheral_aresetn 1 2 3 570 150 860 260 1150J
+preplace netloc sys_clock_1 1 0 1 NJ 150
+preplace netloc Pipeline_top_1_axi_periph_M00_AXI 1 4 1 N 130
+preplace netloc Pipeline_top_1_m_axi 1 3 1 N 70
+preplace netloc axi_uartlite_0_UART 1 5 1 N 140
+levelinfo -pg 1 -10 110 390 670 1000 1285 1430
+pagesize -pg 1 -db -bbox -sgen -130 0 1540 290
+"
+}
+{
+   "da_axi4_cnt":"3",
+   "da_board_cnt":"9"
+}

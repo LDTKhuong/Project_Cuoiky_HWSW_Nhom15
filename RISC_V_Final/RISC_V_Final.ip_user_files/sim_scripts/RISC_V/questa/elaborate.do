@@ -1,0 +1,1 @@
+vopt -l elaborate.log +acc=npr -suppress 10016  -L xil_defaultlib -L axi_lite_ipif_v3_0_4 -L lib_pkg_v1_0_3 -L lib_srl_fifo_v1_0_3 -L lib_cdc_v1_0_2 -L axi_uartlite_v2_0_33 -L proc_sys_reset_v5_0_14 -L unisims_ver -L unimacro_ver -L secureip -work xil_defaultlib xil_defaultlib.RISC_V xil_defaultlib.glbl -o RISC_V_opt

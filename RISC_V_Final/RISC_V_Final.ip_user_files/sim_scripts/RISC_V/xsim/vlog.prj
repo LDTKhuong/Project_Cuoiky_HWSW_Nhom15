@@ -1,0 +1,10 @@
+verilog xil_defaultlib --include "../../../../RISC_V_Final.gen/sources_1/bd/RISC_V/ipshared/c2c6" \
+"../../../bd/RISC_V/ip/RISC_V_Pipeline_top_1_0/sim/RISC_V_Pipeline_top_1_0.v" \
+"../../../bd/RISC_V/ip/RISC_V_clk_wiz_1/RISC_V_clk_wiz_1_clk_wiz.v" \
+"../../../bd/RISC_V/ip/RISC_V_clk_wiz_1/RISC_V_clk_wiz_1.v" \
+"../../../bd/RISC_V/sim/RISC_V.v" \
+
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

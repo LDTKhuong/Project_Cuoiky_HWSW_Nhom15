@@ -1,0 +1,14 @@
+#-----------------------------------------------------------
+# Vivado v2023.2 (64-bit)
+# SW Build 4029153 on Fri Oct 13 20:14:34 MDT 2023
+# IP Build 4028589 on Sat Oct 14 00:45:43 MDT 2023
+# SharedData Build 4025554 on Tue Oct 10 17:18:54 MDT 2023
+# Start of session at: Sat Jul  4 22:57:31 2026
+# Process ID: 18332
+# Current directory: D:/hwsw_proj4/RISC_V_Final/RISC_V_Final.runs/impl_1
+# Command line: vivado.exe -log RISC_V_wrapper.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source RISC_V_wrapper.tcl -notrace
+# Log file: D:/hwsw_proj4/RISC_V_Final/RISC_V_Final.runs/impl_1/RISC_V_wrapper.vdi
+# Journal file: D:/hwsw_proj4/RISC_V_Final/RISC_V_Final.runs/impl_1\vivado.jou
+# Running On: LAPTOP-RM3J4MJ6, OS: Windows, CPU Frequency: 2096 MHz, CPU Physical cores: 12, Host memory: 7879 MB
+#-----------------------------------------------------------
+source RISC_V_wrapper.tcl -notrace

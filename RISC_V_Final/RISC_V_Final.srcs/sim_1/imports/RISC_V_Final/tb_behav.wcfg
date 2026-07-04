@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="tb_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="ipif_pkg" />
+            <top_module name="lib_pkg" />
+            <top_module name="tb" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="3.780000 us"></ZoomStartTime>
+      <ZoomEndTime time="2,773.780001 us"></ZoomEndTime>
+      <Cursor1Time time="902.788000 us"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="189"></NameColumnWidth>
+      <ValueColumnWidth column_width="85"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="23" />
+   <wvobject fp_name="/tb/dut/RISC_V_i/Pipeline_top_1/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/reset" type="logic">
+      <obj_property name="ElementShortName">reset</obj_property>
+      <obj_property name="ObjectShortName">reset</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/uart_txd" type="logic">
+      <obj_property name="ElementShortName">uart_txd</obj_property>
+      <obj_property name="ObjectShortName">uart_txd</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/uart_rxd" type="logic">
+      <obj_property name="ElementShortName">uart_rxd</obj_property>
+      <obj_property name="ObjectShortName">uart_rxd</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/RISC_V_i/Pipeline_top_1/inst/Fetch/PCF" type="array">
+      <obj_property name="ElementShortName">PCF[31:0]</obj_property>
+      <obj_property name="ObjectShortName">PCF[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/RISC_V_i/Pipeline_top_1/inst/Fetch/InstrF" type="array">
+      <obj_property name="ElementShortName">InstrF[31:0]</obj_property>
+      <obj_property name="ObjectShortName">InstrF[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/RISC_V_i/Pipeline_top_1/inst/Decode/rf/Register[6]" type="array">
+      <obj_property name="ElementShortName">[6][31:0]</obj_property>
+      <obj_property name="ObjectShortName">[6][31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/RISC_V_i/Pipeline_top_1/inst/Decode/rf/Register[5]" type="array">
+      <obj_property name="ElementShortName">[5][31:0]</obj_property>
+      <obj_property name="ObjectShortName">[5][31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/RISC_V_i/axi_uartlite_0/U0/UARTLITE_CORE_I/UARTLITE_TX_I/data_to_transfer" type="array">
+      <obj_property name="ElementShortName">data_to_transfer[0:7]</obj_property>
+      <obj_property name="ObjectShortName">data_to_transfer[0:7]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/RISC_V_i/axi_uartlite_0/U0/UARTLITE_CORE_I/UARTLITE_TX_I/TX_Data" type="array">
+      <obj_property name="ElementShortName">TX_Data[0:7]</obj_property>
+      <obj_property name="ObjectShortName">TX_Data[0:7]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/RISC_V_i/axi_uartlite_0/U0/UARTLITE_CORE_I/UARTLITE_TX_I/tx_Data_Enable" type="logic">
+      <obj_property name="ElementShortName">tx_Data_Enable</obj_property>
+      <obj_property name="ObjectShortName">tx_Data_Enable</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/RISC_V_i/axi_uartlite_0/U0/UARTLITE_CORE_I/UARTLITE_TX_I/tx_Start" type="logic">
+      <obj_property name="ElementShortName">tx_Start</obj_property>
+      <obj_property name="ObjectShortName">tx_Start</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/RISC_V_i/axi_uartlite_0/U0/UARTLITE_CORE_I/UARTLITE_TX_I/tx_Run" type="logic">
+      <obj_property name="ElementShortName">tx_Run</obj_property>
+      <obj_property name="ObjectShortName">tx_Run</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/RISC_V_i/Pipeline_top_1/m_axi_awaddr" type="array">
+      <obj_property name="ElementShortName">m_axi_awaddr[31:0]</obj_property>
+      <obj_property name="ObjectShortName">m_axi_awaddr[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/RISC_V_i/Pipeline_top_1/m_axi_awvalid" type="logic">
+      <obj_property name="ElementShortName">m_axi_awvalid</obj_property>
+      <obj_property name="ObjectShortName">m_axi_awvalid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/RISC_V_i/Pipeline_top_1/m_axi_awready" type="logic">
+      <obj_property name="ElementShortName">m_axi_awready</obj_property>
+      <obj_property name="ObjectShortName">m_axi_awready</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/RISC_V_i/Pipeline_top_1/m_axi_wdata" type="array">
+      <obj_property name="ElementShortName">m_axi_wdata[31:0]</obj_property>
+      <obj_property name="ObjectShortName">m_axi_wdata[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/RISC_V_i/Pipeline_top_1/m_axi_wstrb" type="array">
+      <obj_property name="ElementShortName">m_axi_wstrb[3:0]</obj_property>
+      <obj_property name="ObjectShortName">m_axi_wstrb[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/RISC_V_i/Pipeline_top_1/m_axi_wvalid" type="logic">
+      <obj_property name="ElementShortName">m_axi_wvalid</obj_property>
+      <obj_property name="ObjectShortName">m_axi_wvalid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/RISC_V_i/Pipeline_top_1/m_axi_wready" type="logic">
+      <obj_property name="ElementShortName">m_axi_wready</obj_property>
+      <obj_property name="ObjectShortName">m_axi_wready</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/RISC_V_i/Pipeline_top_1/m_axi_bresp" type="array">
+      <obj_property name="ElementShortName">m_axi_bresp[1:0]</obj_property>
+      <obj_property name="ObjectShortName">m_axi_bresp[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/RISC_V_i/Pipeline_top_1/m_axi_bvalid" type="logic">
+      <obj_property name="ElementShortName">m_axi_bvalid</obj_property>
+      <obj_property name="ObjectShortName">m_axi_bvalid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/dut/RISC_V_i/Pipeline_top_1/m_axi_bready" type="logic">
+      <obj_property name="ElementShortName">m_axi_bready</obj_property>
+      <obj_property name="ObjectShortName">m_axi_bready</obj_property>
+   </wvobject>
+</wave_config>

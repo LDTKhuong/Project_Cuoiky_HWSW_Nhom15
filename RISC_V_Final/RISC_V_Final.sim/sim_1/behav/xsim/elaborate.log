@@ -1,0 +1,92 @@
+Vivado Simulator v2023.2
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2023 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: D:/Xilinx/Vivado/2023.2/bin/unwrapped/win64.o/xelab.exe --incr --debug typical --relax --mt 2 -L xil_defaultlib -L axi_lite_ipif_v3_0_4 -L lib_pkg_v1_0_3 -L lib_srl_fifo_v1_0_3 -L lib_cdc_v1_0_2 -L axi_uartlite_v2_0_33 -L proc_sys_reset_v5_0_14 -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_behav xil_defaultlib.tb xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+WARNING: [VRFC 10-5021] port 'interrupt' is not connected on this instance [D:/hwsw_proj4/RISC_V_Final/RISC_V_Final.ip_user_files/bd/RISC_V/sim/RISC_V.v:131]
+WARNING: [VRFC 10-5021] port 'mb_reset' is not connected on this instance [D:/hwsw_proj4/RISC_V_Final/RISC_V_Final.ip_user_files/bd/RISC_V/sim/RISC_V.v:158]
+Completed static elaboration
+Starting simulation data flow analysis
+WARNING: [XSIM 43-4099] "D:/hwsw_proj4/RISC_V_Final/RISC_V_Final.srcs/sources_1/imports/src/ALU.v" Line 15. Module ALU doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/hwsw_proj4/RISC_V_Final/RISC_V_Final.srcs/sources_1/imports/src/ALU_Decoder.v" Line 15. Module ALU_Decoder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/hwsw_proj4/RISC_V_Final/RISC_V_Final.srcs/sources_1/imports/src/ALU.v" Line 15. Module ALU doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/hwsw_proj4/RISC_V_Final/RISC_V_Final.srcs/sources_1/imports/src/ALU_Decoder.v" Line 15. Module ALU_Decoder doesn't have a timescale but at least one module in design has a timescale.
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package std.standard
+Compiling package std.textio
+Compiling package ieee.std_logic_1164
+Compiling package ieee.numeric_std
+Compiling package ieee.std_logic_arith
+Compiling package ieee.std_logic_unsigned
+Compiling package axi_lite_ipif_v3_0_4.ipif_pkg
+Compiling package synopsys.attributes
+Compiling package ieee.std_logic_misc
+Compiling package unisim.vcomponents
+Compiling package ieee.vital_timing
+Compiling package ieee.vital_primitives
+Compiling package unisim.vpkg
+Compiling package lib_pkg_v1_0_3.lib_pkg
+Compiling module xil_defaultlib.Mux
+Compiling module xil_defaultlib.PC_Module
+Compiling module xil_defaultlib.Instruction_Memory
+Compiling module xil_defaultlib.PC_Adder
+Compiling module xil_defaultlib.fetch_cycle
+Compiling module xil_defaultlib.Register_File
+Compiling module xil_defaultlib.Sign_Extend
+Compiling module xil_defaultlib.decode_cycle
+Compiling module xil_defaultlib.Mux_3_by_1
+Compiling module xil_defaultlib.ALU
+Compiling module xil_defaultlib.execute_cycle
+Compiling module xil_defaultlib.memory_cycle
+Compiling module xil_defaultlib.writeback_cycle
+Compiling module xil_defaultlib.Main_Decoder
+Compiling module xil_defaultlib.ALU_Decoder
+Compiling module xil_defaultlib.Control_Unit_Top
+Compiling module xil_defaultlib.hazard_unit
+Compiling module xil_defaultlib.AXI_Master_Bridge
+Compiling module xil_defaultlib.Pipeline_top
+Compiling module xil_defaultlib.RISC_V_Pipeline_top_1_0
+Compiling module xil_defaultlib.s00_couplers_imp_XTZENJ
+Compiling module xil_defaultlib.RISC_V_Pipeline_top_1_axi_periph...
+Compiling architecture rtl of entity axi_uartlite_v2_0_33.baudrate [\baudrate(c_ratio=27)\]
+Compiling architecture fdre_v of entity unisim.FDRE [fdre_default]
+Compiling architecture fdr_v of entity unisim.FDR [fdr_default]
+Compiling architecture implementation of entity lib_cdc_v1_0_2.cdc_sync [\cdc_sync(c_mtbf_stages=4)\]
+Compiling architecture imp of entity lib_srl_fifo_v1_0_3.cntr_incr_decr_addn_f [\cntr_incr_decr_addn_f(c_size=5,...]
+Compiling architecture behavioral of entity lib_srl_fifo_v1_0_3.dynshreg_f [\dynshreg_f(c_depth=16,c_dwidth=...]
+Compiling architecture imp of entity lib_srl_fifo_v1_0_3.srl_fifo_rbu_f [\srl_fifo_rbu_f(c_dwidth=8,c_fam...]
+Compiling architecture imp of entity lib_srl_fifo_v1_0_3.srl_fifo_f [\srl_fifo_f(c_dwidth=8,c_family=...]
+Compiling architecture rtl of entity axi_uartlite_v2_0_33.uartlite_rx [\uartlite_rx(c_family="zynq")(1,...]
+Compiling architecture rtl of entity axi_uartlite_v2_0_33.uartlite_tx [\uartlite_tx(c_family="zynq")(1,...]
+Compiling architecture rtl of entity axi_uartlite_v2_0_33.uartlite_core [\uartlite_core(c_family="zynq",c...]
+Compiling architecture imp of entity axi_lite_ipif_v3_0_4.pselect_f [\pselect_f(c_ab=2,c_aw=2,c_bar="...]
+Compiling architecture imp of entity axi_lite_ipif_v3_0_4.pselect_f [\pselect_f(c_ab=2,c_aw=2,c_bar="...]
+Compiling architecture imp of entity axi_lite_ipif_v3_0_4.pselect_f [\pselect_f(c_ab=2,c_aw=2,c_bar="...]
+Compiling architecture imp of entity axi_lite_ipif_v3_0_4.pselect_f [\pselect_f(c_ab=2,c_aw=2,c_bar="...]
+Compiling architecture imp of entity axi_lite_ipif_v3_0_4.address_decoder [\address_decoder(c_bus_awidth=4,...]
+Compiling architecture imp of entity axi_lite_ipif_v3_0_4.slave_attachment [\slave_attachment(c_ard_addr_ran...]
+Compiling architecture imp of entity axi_lite_ipif_v3_0_4.axi_lite_ipif [\axi_lite_ipif(c_s_axi_addr_widt...]
+Compiling architecture rtl of entity axi_uartlite_v2_0_33.axi_uartlite [\axi_uartlite(c_family="zynq",c_...]
+Compiling architecture risc_v_axi_uartlite_0_2_arch of entity xil_defaultlib.RISC_V_axi_uartlite_0_2 [risc_v_axi_uartlite_0_2_default]
+Compiling module unisims_ver.IBUF
+Compiling module unisims_ver.MMCME2_ADV(CLKFBOUT_MULT_F=20.0,...
+Compiling module unisims_ver.BUFG
+Compiling module xil_defaultlib.RISC_V_clk_wiz_1_clk_wiz
+Compiling module xil_defaultlib.RISC_V_clk_wiz_1
+Compiling architecture fdre_v of entity unisim.FDRE [\FDRE(init='1')\]
+Compiling architecture implementation of entity lib_cdc_v1_0_2.cdc_sync [\cdc_sync(c_vector_width=2,c_mtb...]
+Compiling architecture srl16e_v of entity unisim.SRL16E [\SRL16E(init="1111111111111111")...]
+Compiling architecture srl16_v of entity unisim.SRL16 [\SRL16(init="1111111111111111")(...]
+Compiling architecture imp of entity proc_sys_reset_v5_0_14.lpf [\lpf(c_ext_rst_width=4,c_aux_rst...]
+Compiling architecture imp of entity proc_sys_reset_v5_0_14.upcnt_n [\upcnt_n(c_size=6)\]
+Compiling architecture imp of entity proc_sys_reset_v5_0_14.sequence_psr [sequence_psr_default]
+Compiling architecture imp of entity proc_sys_reset_v5_0_14.proc_sys_reset [\proc_sys_reset(c_family="zynq",...]
+Compiling architecture risc_v_rst_clk_wiz_100m_1_arch of entity xil_defaultlib.RISC_V_rst_clk_wiz_100M_1 [risc_v_rst_clk_wiz_100m_1_defaul...]
+Compiling module xil_defaultlib.RISC_V
+Compiling module xil_defaultlib.RISC_V_wrapper
+Compiling module xil_defaultlib.tb
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot tb_behav

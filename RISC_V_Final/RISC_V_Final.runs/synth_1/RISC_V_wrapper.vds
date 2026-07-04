@@ -1,0 +1,272 @@
+#-----------------------------------------------------------
+# Vivado v2023.2 (64-bit)
+# SW Build 4029153 on Fri Oct 13 20:14:34 MDT 2023
+# IP Build 4028589 on Sat Oct 14 00:45:43 MDT 2023
+# SharedData Build 4025554 on Tue Oct 10 17:18:54 MDT 2023
+# Start of session at: Sat Jul  4 22:56:36 2026
+# Process ID: 15988
+# Current directory: D:/hwsw_proj4/RISC_V_Final/RISC_V_Final.runs/synth_1
+# Command line: vivado.exe -log RISC_V_wrapper.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source RISC_V_wrapper.tcl
+# Log file: D:/hwsw_proj4/RISC_V_Final/RISC_V_Final.runs/synth_1/RISC_V_wrapper.vds
+# Journal file: D:/hwsw_proj4/RISC_V_Final/RISC_V_Final.runs/synth_1\vivado.jou
+# Running On: LAPTOP-RM3J4MJ6, OS: Windows, CPU Frequency: 2096 MHz, CPU Physical cores: 12, Host memory: 7879 MB
+#-----------------------------------------------------------
+source RISC_V_wrapper.tcl -notrace
+create_project: Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 476.504 ; gain = 185.742
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'D:/Xilinx/Vivado/2023.2/data/ip'.
+Command: read_checkpoint -auto_incremental -incremental D:/hwsw_proj4/RISC_V_Final/RISC_V_Final.srcs/utils_1/imports/synth_1/RISC_V_wrapper.dcp
+INFO: [Vivado 12-5825] Read reference checkpoint from D:/hwsw_proj4/RISC_V_Final/RISC_V_Final.srcs/utils_1/imports/synth_1/RISC_V_wrapper.dcp for incremental synthesis
+INFO: [Vivado 12-7989] Please ensure there are no constraint changes
+Command: synth_design -top RISC_V_wrapper -part xc7z010clg400-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7z010'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7z010'
+WARNING: [Vivado_Tcl 4-1809] The reference checkpoint is from an old version of Vivado; A full resynthesis flow will be run
+INFO: [Device 21-403] Loading part xc7z010clg400-1
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 8092
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 1327.121 ; gain = 440.836
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'RISC_V_wrapper' [D:/hwsw_proj4/RISC_V_Final/RISC_V_Final.gen/sources_1/bd/RISC_V/hdl/RISC_V_wrapper.v:13]
+INFO: [Synth 8-6157] synthesizing module 'RISC_V' [d:/hwsw_proj4/RISC_V_Final/RISC_V_Final.gen/sources_1/bd/RISC_V/synth/RISC_V.v:13]
+INFO: [Synth 8-6157] synthesizing module 'RISC_V_Pipeline_top_1_0' [D:/hwsw_proj4/RISC_V_Final/RISC_V_Final.runs/synth_1/.Xil/Vivado-15988-LAPTOP-RM3J4MJ6/realtime/RISC_V_Pipeline_top_1_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'RISC_V_Pipeline_top_1_0' (0#1) [D:/hwsw_proj4/RISC_V_Final/RISC_V_Final.runs/synth_1/.Xil/Vivado-15988-LAPTOP-RM3J4MJ6/realtime/RISC_V_Pipeline_top_1_0_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'RISC_V_Pipeline_top_1_axi_periph_0' [d:/hwsw_proj4/RISC_V_Final/RISC_V_Final.gen/sources_1/bd/RISC_V/synth/RISC_V.v:167]
+INFO: [Synth 8-6157] synthesizing module 's00_couplers_imp_XTZENJ' [d:/hwsw_proj4/RISC_V_Final/RISC_V_Final.gen/sources_1/bd/RISC_V/synth/RISC_V.v:367]
+INFO: [Synth 8-6155] done synthesizing module 's00_couplers_imp_XTZENJ' (0#1) [d:/hwsw_proj4/RISC_V_Final/RISC_V_Final.gen/sources_1/bd/RISC_V/synth/RISC_V.v:367]
+INFO: [Synth 8-6155] done synthesizing module 'RISC_V_Pipeline_top_1_axi_periph_0' (0#1) [d:/hwsw_proj4/RISC_V_Final/RISC_V_Final.gen/sources_1/bd/RISC_V/synth/RISC_V.v:167]
+INFO: [Synth 8-6157] synthesizing module 'RISC_V_axi_uartlite_0_2' [D:/hwsw_proj4/RISC_V_Final/RISC_V_Final.runs/synth_1/.Xil/Vivado-15988-LAPTOP-RM3J4MJ6/realtime/RISC_V_axi_uartlite_0_2_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'RISC_V_axi_uartlite_0_2' (0#1) [D:/hwsw_proj4/RISC_V_Final/RISC_V_Final.runs/synth_1/.Xil/Vivado-15988-LAPTOP-RM3J4MJ6/realtime/RISC_V_axi_uartlite_0_2_stub.v:6]
+WARNING: [Synth 8-7071] port 'interrupt' of module 'RISC_V_axi_uartlite_0_2' is unconnected for instance 'axi_uartlite_0' [d:/hwsw_proj4/RISC_V_Final/RISC_V_Final.gen/sources_1/bd/RISC_V/synth/RISC_V.v:131]
+WARNING: [Synth 8-7023] instance 'axi_uartlite_0' of module 'RISC_V_axi_uartlite_0_2' has 22 connections declared, but only 21 given [d:/hwsw_proj4/RISC_V_Final/RISC_V_Final.gen/sources_1/bd/RISC_V/synth/RISC_V.v:131]
+INFO: [Synth 8-6157] synthesizing module 'RISC_V_clk_wiz_1' [D:/hwsw_proj4/RISC_V_Final/RISC_V_Final.runs/synth_1/.Xil/Vivado-15988-LAPTOP-RM3J4MJ6/realtime/RISC_V_clk_wiz_1_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'RISC_V_clk_wiz_1' (0#1) [D:/hwsw_proj4/RISC_V_Final/RISC_V_Final.runs/synth_1/.Xil/Vivado-15988-LAPTOP-RM3J4MJ6/realtime/RISC_V_clk_wiz_1_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'RISC_V_rst_clk_wiz_100M_1' [D:/hwsw_proj4/RISC_V_Final/RISC_V_Final.runs/synth_1/.Xil/Vivado-15988-LAPTOP-RM3J4MJ6/realtime/RISC_V_rst_clk_wiz_100M_1_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'RISC_V_rst_clk_wiz_100M_1' (0#1) [D:/hwsw_proj4/RISC_V_Final/RISC_V_Final.runs/synth_1/.Xil/Vivado-15988-LAPTOP-RM3J4MJ6/realtime/RISC_V_rst_clk_wiz_100M_1_stub.v:6]
+WARNING: [Synth 8-7071] port 'mb_reset' of module 'RISC_V_rst_clk_wiz_100M_1' is unconnected for instance 'rst_clk_wiz' [d:/hwsw_proj4/RISC_V_Final/RISC_V_Final.gen/sources_1/bd/RISC_V/synth/RISC_V.v:158]
+WARNING: [Synth 8-7071] port 'bus_struct_reset' of module 'RISC_V_rst_clk_wiz_100M_1' is unconnected for instance 'rst_clk_wiz' [d:/hwsw_proj4/RISC_V_Final/RISC_V_Final.gen/sources_1/bd/RISC_V/synth/RISC_V.v:158]
+WARNING: [Synth 8-7071] port 'peripheral_reset' of module 'RISC_V_rst_clk_wiz_100M_1' is unconnected for instance 'rst_clk_wiz' [d:/hwsw_proj4/RISC_V_Final/RISC_V_Final.gen/sources_1/bd/RISC_V/synth/RISC_V.v:158]
+WARNING: [Synth 8-7071] port 'interconnect_aresetn' of module 'RISC_V_rst_clk_wiz_100M_1' is unconnected for instance 'rst_clk_wiz' [d:/hwsw_proj4/RISC_V_Final/RISC_V_Final.gen/sources_1/bd/RISC_V/synth/RISC_V.v:158]
+WARNING: [Synth 8-7023] instance 'rst_clk_wiz' of module 'RISC_V_rst_clk_wiz_100M_1' has 10 connections declared, but only 6 given [d:/hwsw_proj4/RISC_V_Final/RISC_V_Final.gen/sources_1/bd/RISC_V/synth/RISC_V.v:158]
+INFO: [Synth 8-6155] done synthesizing module 'RISC_V' (0#1) [d:/hwsw_proj4/RISC_V_Final/RISC_V_Final.gen/sources_1/bd/RISC_V/synth/RISC_V.v:13]
+INFO: [Synth 8-6155] done synthesizing module 'RISC_V_wrapper' (0#1) [D:/hwsw_proj4/RISC_V_Final/RISC_V_Final.gen/sources_1/bd/RISC_V/hdl/RISC_V_wrapper.v:13]
+WARNING: [Synth 8-7129] Port M_ACLK in module s00_couplers_imp_XTZENJ is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_ARESETN in module s00_couplers_imp_XTZENJ is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_ACLK in module s00_couplers_imp_XTZENJ is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_ARESETN in module s00_couplers_imp_XTZENJ is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ACLK in module RISC_V_Pipeline_top_1_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ARESETN in module RISC_V_Pipeline_top_1_axi_periph_0 is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:07 ; elapsed = 00:00:08 . Memory (MB): peak = 1434.473 ; gain = 548.188
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:07 ; elapsed = 00:00:08 . Memory (MB): peak = 1434.473 ; gain = 548.188
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:07 ; elapsed = 00:00:08 . Memory (MB): peak = 1434.473 ; gain = 548.188
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.005 . Memory (MB): peak = 1434.473 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [d:/hwsw_proj4/RISC_V_Final/RISC_V_Final.gen/sources_1/bd/RISC_V/ip/RISC_V_axi_uartlite_0_2/RISC_V_axi_uartlite_0_2/RISC_V_axi_uartlite_0_2_in_context.xdc] for cell 'RISC_V_i/axi_uartlite_0'
+Finished Parsing XDC File [d:/hwsw_proj4/RISC_V_Final/RISC_V_Final.gen/sources_1/bd/RISC_V/ip/RISC_V_axi_uartlite_0_2/RISC_V_axi_uartlite_0_2/RISC_V_axi_uartlite_0_2_in_context.xdc] for cell 'RISC_V_i/axi_uartlite_0'
+Parsing XDC File [d:/hwsw_proj4/RISC_V_Final/RISC_V_Final.gen/sources_1/bd/RISC_V/ip/RISC_V_Pipeline_top_1_0/RISC_V_Pipeline_top_1_0/RISC_V_Pipeline_top_1_0_in_context.xdc] for cell 'RISC_V_i/Pipeline_top_1'
+Finished Parsing XDC File [d:/hwsw_proj4/RISC_V_Final/RISC_V_Final.gen/sources_1/bd/RISC_V/ip/RISC_V_Pipeline_top_1_0/RISC_V_Pipeline_top_1_0/RISC_V_Pipeline_top_1_0_in_context.xdc] for cell 'RISC_V_i/Pipeline_top_1'
+Parsing XDC File [d:/hwsw_proj4/RISC_V_Final/RISC_V_Final.gen/sources_1/bd/RISC_V/ip/RISC_V_clk_wiz_1/RISC_V_clk_wiz_1/RISC_V_clk_wiz_1_in_context.xdc] for cell 'RISC_V_i/clk_wiz'
+Finished Parsing XDC File [d:/hwsw_proj4/RISC_V_Final/RISC_V_Final.gen/sources_1/bd/RISC_V/ip/RISC_V_clk_wiz_1/RISC_V_clk_wiz_1/RISC_V_clk_wiz_1_in_context.xdc] for cell 'RISC_V_i/clk_wiz'
+Parsing XDC File [d:/hwsw_proj4/RISC_V_Final/RISC_V_Final.gen/sources_1/bd/RISC_V/ip/RISC_V_rst_clk_wiz_100M_1/RISC_V_rst_clk_wiz_100M_1/RISC_V_rst_clk_wiz_100M_1_in_context.xdc] for cell 'RISC_V_i/rst_clk_wiz'
+Finished Parsing XDC File [d:/hwsw_proj4/RISC_V_Final/RISC_V_Final.gen/sources_1/bd/RISC_V/ip/RISC_V_rst_clk_wiz_100M_1/RISC_V_rst_clk_wiz_100M_1/RISC_V_rst_clk_wiz_100M_1_in_context.xdc] for cell 'RISC_V_i/rst_clk_wiz'
+Parsing XDC File [D:/hwsw_proj4/RISC_V_Final/RISC_V_Final.srcs/constrs_1/new/pin_1.xdc]
+Finished Parsing XDC File [D:/hwsw_proj4/RISC_V_Final/RISC_V_Final.srcs/constrs_1/new/pin_1.xdc]
+Parsing XDC File [D:/hwsw_proj4/RISC_V_Final/RISC_V_Final.runs/synth_1/dont_touch.xdc]
+Finished Parsing XDC File [D:/hwsw_proj4/RISC_V_Final/RISC_V_Final.runs/synth_1/dont_touch.xdc]
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1434.473 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.006 . Memory (MB): peak = 1434.473 ; gain = 0.000
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:16 ; elapsed = 00:00:16 . Memory (MB): peak = 1434.473 ; gain = 548.188
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7z010clg400-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:16 ; elapsed = 00:00:16 . Memory (MB): peak = 1434.473 ; gain = 548.188
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+Applied set_property IO_BUFFER_TYPE = NONE for sys_clock. (constraint file  d:/hwsw_proj4/RISC_V_Final/RISC_V_Final.gen/sources_1/bd/RISC_V/ip/RISC_V_clk_wiz_1/RISC_V_clk_wiz_1/RISC_V_clk_wiz_1_in_context.xdc, line 3).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for sys_clock. (constraint file  d:/hwsw_proj4/RISC_V_Final/RISC_V_Final.gen/sources_1/bd/RISC_V/ip/RISC_V_clk_wiz_1/RISC_V_clk_wiz_1/RISC_V_clk_wiz_1_in_context.xdc, line 4).
+Applied set_property KEEP_HIERARCHY = SOFT for RISC_V_i. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for RISC_V_i/axi_uartlite_0. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for RISC_V_i/Pipeline_top_1. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for RISC_V_i/Pipeline_top_1_axi_periph. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for RISC_V_i/clk_wiz. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for RISC_V_i/rst_clk_wiz. (constraint file  auto generated constraint).
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:16 ; elapsed = 00:00:16 . Memory (MB): peak = 1434.473 ; gain = 548.188
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:16 ; elapsed = 00:00:16 . Memory (MB): peak = 1434.473 ; gain = 548.188
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 80 (col length:40)
+BRAMs: 120 (col length: RAMB18 40 RAMB36 20)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+WARNING: [Synth 8-7129] Port ACLK in module RISC_V_Pipeline_top_1_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ARESETN in module RISC_V_Pipeline_top_1_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M00_ACLK in module RISC_V_Pipeline_top_1_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M00_ARESETN in module RISC_V_Pipeline_top_1_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S00_ACLK in module RISC_V_Pipeline_top_1_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S00_ARESETN in module RISC_V_Pipeline_top_1_axi_periph_0 is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:17 ; elapsed = 00:00:18 . Memory (MB): peak = 1434.473 ; gain = 548.188
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:23 ; elapsed = 00:00:24 . Memory (MB): peak = 1434.473 ; gain = 548.188
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:23 ; elapsed = 00:00:24 . Memory (MB): peak = 1434.473 ; gain = 548.188
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:23 ; elapsed = 00:00:24 . Memory (MB): peak = 1434.473 ; gain = 548.188
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:29 ; elapsed = 00:00:30 . Memory (MB): peak = 1434.473 ; gain = 548.188
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:29 ; elapsed = 00:00:30 . Memory (MB): peak = 1434.473 ; gain = 548.188
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:29 ; elapsed = 00:00:30 . Memory (MB): peak = 1434.473 ; gain = 548.188
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:29 ; elapsed = 00:00:30 . Memory (MB): peak = 1434.473 ; gain = 548.188
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:29 ; elapsed = 00:00:30 . Memory (MB): peak = 1434.473 ; gain = 548.188
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:29 ; elapsed = 00:00:30 . Memory (MB): peak = 1434.473 ; gain = 548.188
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++------+--------------------------+----------+
+|      |BlackBox name             |Instances |
++------+--------------------------+----------+
+|1     |RISC_V_Pipeline_top_1_0   |         1|
+|2     |RISC_V_axi_uartlite_0_2   |         1|
+|3     |RISC_V_clk_wiz_1          |         1|
+|4     |RISC_V_rst_clk_wiz_100M_1 |         1|
++------+--------------------------+----------+
+
+Report Cell Usage: 
++------+------------------------+------+
+|      |Cell                    |Count |
++------+------------------------+------+
+|1     |RISC_V_Pipeline_top_1   |     1|
+|2     |RISC_V_axi_uartlite_0   |     1|
+|3     |RISC_V_clk_wiz          |     1|
+|4     |RISC_V_rst_clk_wiz_100M |     1|
+|5     |IBUF                    |     2|
+|6     |OBUF                    |     1|
++------+------------------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:29 ; elapsed = 00:00:30 . Memory (MB): peak = 1434.473 ; gain = 548.188
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 7 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:21 ; elapsed = 00:00:28 . Memory (MB): peak = 1434.473 ; gain = 548.188
+Synthesis Optimization Complete : Time (s): cpu = 00:00:30 ; elapsed = 00:00:30 . Memory (MB): peak = 1434.473 ; gain = 548.188
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.003 . Memory (MB): peak = 1434.473 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1441.719 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: 301e20f6
+INFO: [Common 17-83] Releasing license: Synthesis
+37 Infos, 21 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:35 ; elapsed = 00:00:36 . Memory (MB): peak = 1441.719 ; gain = 951.031
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1441.719 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'D:/hwsw_proj4/RISC_V_Final/RISC_V_Final.runs/synth_1/RISC_V_wrapper.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_utilization -file RISC_V_wrapper_utilization_synth.rpt -pb RISC_V_wrapper_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Sat Jul  4 22:57:22 2026...
